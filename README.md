@@ -7,16 +7,19 @@
 
   <br/>
 
-  <!-- Redes e Métricas do GitHub -->
+  <!-- Redes Sociais e Métricas do GitHub -->
   <p align="center">
+    <a href="https://www.linkedin.com/in/alexandre-gomes-sec/" target="_blank">
+      <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    </a>
     <a href="https://www.instagram.com/__.xande._" target="_blank">
       <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
     </a>
-    <a href="https://github.com/AlexandreG3k?tab=repositories&sort=stargazers" target="_blank">
-      <img src="https://custom-icon-badges.demolab.com/github/stars/AlexandreG3k?color=1db954&style=for-the-badge&labelColor=121212&logo=star&label=Estrelas" alt="Estrelas" />
-    </a>
     <a href="https://github.com/AlexandreG3k?tab=followers" target="_blank">
-      <img src="https://custom-icon-badges.demolab.com/github/followers/AlexandreG3k?color=00ff66&labelColor=121212&style=for-the-badge&logo=github&label=Seguidores&logoColor=black" alt="Seguidores" />
+      <img src="https://custom-icon-badges.demolab.com/github/followers/AlexandreG3k?color=0969da&style=for-the-badge&labelColor=033d8b&logo=people&label=Seguidores&logoColor=white" alt="Seguidores" />
+    </a>
+    <a href="https://github.com/AlexandreG3k?tab=repositories&sort=stargazers" target="_blank">
+      <img src="https://custom-icon-badges.demolab.com/github/stars/AlexandreG3k?color=bf8700&style=for-the-badge&labelColor=7d4e00&logo=star&label=Estrelas&logoColor=white" alt="Estrelas" />
     </a>
   </p>
 
